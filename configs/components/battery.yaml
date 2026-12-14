@@ -1,1 +1,21 @@
-
+name: battery
+type: power_supply
+dimensions:
+- 0.034
+- 0.025
+- 0.009
+mass: 0.036
+operating:
+  voltage: 7.4
+mujoco:
+  color:
+  - 0.13
+  - 0.14
+  - 0.19
+  - 1
+constraints:
+  fixed: true
+interfaces:
+- main
+values_source: simulation assumptions; overall width and nominal tilt range follow
+  Liu et al.

@@ -1,0 +1,29 @@
+name: connectors
+type: magnetic_interface
+dimensions:
+- 0.03
+- 0.03
+- 0.004
+mass: 0.014
+operating:
+  offset: 0.04
+  capture_distance: 0.007
+  capture_angle: 0.19
+  capture_speed: 0.067
+  confirmation_time: 0.23
+mujoco:
+  solref: [0.045, 1]
+  torquescale: 0.045
+  solimp: [0.9, 0.95, 0.001, 0.5, 2]
+  loaded_solref: [0.012, 1]
+  loaded_solimp: [0.95, 0.995, 0.001, 0.5, 2]
+  loaded_torquescale: 0.20
+constraints:
+  exclusive: true
+interfaces:
+- L
+- R
+- T
+- B
+values_source: simulation assumptions; overall width and nominal tilt range follow
+  Liu et al.

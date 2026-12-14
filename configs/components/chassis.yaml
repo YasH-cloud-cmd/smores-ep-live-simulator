@@ -1,0 +1,17 @@
+name: chassis
+type: structure
+dimensions:
+- 0.056
+- 0.054
+- 0.054
+mass: 0.215
+operating:
+  clearance: 0.009
+mujoco:
+  shape: box
+constraints:
+  body_width: 0.08
+interfaces:
+- main
+values_source: simulation assumptions; overall width and nominal tilt range follow
+  Liu et al.

@@ -1,0 +1,24 @@
+name: joints
+type: articulation
+dimensions:
+- 0.024
+- 0.024
+- 0.024
+mass: 0.038
+operating:
+  tilt_limit_deg: 90
+  position_gain: 0.42
+  loaded_position_gain: 12.0
+mujoco:
+  damping: 0.017
+  torque_limit: 0.64
+  unpowered_hold_torque: 0.035
+  loaded_damping: 0.35
+  loaded_torque_limit: 4.0
+constraints:
+  pan_continuous: true
+interfaces:
+- pan
+- tilt
+values_source: simulation assumptions; overall width and nominal tilt range follow
+  Liu et al.

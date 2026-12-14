@@ -1,0 +1,17 @@
+name: sensors
+type: localization
+dimensions:
+- 0.012
+- 0.01
+- 0.006
+mass: 0.006
+operating:
+  pose_source: MuJoCo ground truth
+mujoco:
+  noise_std: 0
+constraints:
+  mounted: true
+interfaces:
+- main
+values_source: simulation assumptions; overall width and nominal tilt range follow
+  Liu et al.

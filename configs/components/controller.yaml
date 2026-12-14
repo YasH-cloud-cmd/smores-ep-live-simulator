@@ -1,0 +1,23 @@
+name: controller
+type: electronics
+dimensions:
+- 0.034
+- 0.025
+- 0.004
+mass: 0.014
+operating:
+  feedback_hz: 40
+mujoco:
+  color:
+  - 0.04
+  - 0.28
+  - 0.2
+  - 1
+constraints:
+  voltage: 7.4
+interfaces:
+- wheel_velocity
+- tilt_position
+- pan_position
+values_source: simulation assumptions; overall width and nominal tilt range follow
+  Liu et al.

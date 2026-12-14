@@ -1,0 +1,20 @@
+name: motors
+type: velocity_actuator
+dimensions:
+- 0.014
+- 0.014
+- 0.018
+mass: 0.02
+operating:
+  velocity_limit: 18.0
+  gain: 0.024
+mujoco:
+  torque_limit: 0.075
+  damping: 8.0e-05
+constraints:
+  continuous: true
+interfaces:
+- left
+- right
+values_source: simulation assumptions; overall width and nominal tilt range follow
+  Liu et al.
