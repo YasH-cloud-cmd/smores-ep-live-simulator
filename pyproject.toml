@@ -1,0 +1,19 @@
+[project]
+name = "smores-ep-sim"
+version = "0.1.0"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools]
+py-modules = ["config", "main"]
+packages = ["configs", "models", "simulation", "algorithms", "visualization", "ros2"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.package-data]
+configs = ["*.yaml", "components/*.yaml", "robots/*.yaml", "scenarios/*.yaml"]
