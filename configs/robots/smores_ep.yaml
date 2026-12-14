@@ -1,1 +1,4 @@
-
+name: SMORES-EP
+size: 0.08
+size_source: Liu et al., SMORES-EP, a modular robot with parallel self-assembly
+components: [chassis, motors, wheels, joints, connectors, controller, battery, sensors]
