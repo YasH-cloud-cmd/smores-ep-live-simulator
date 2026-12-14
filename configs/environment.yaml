@@ -1,0 +1,4 @@
+half_extent: 0.72
+gravity: 9.81
+floor_friction: 0.85
+grid: 0.10

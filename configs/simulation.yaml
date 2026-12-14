@@ -1,0 +1,4 @@
+timestep: 0.0025
+control_hz: 40
+max_time: 160
+seed: 7

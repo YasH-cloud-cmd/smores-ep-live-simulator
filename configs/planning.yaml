@@ -1,0 +1,7 @@
+grid: 0.10
+refined_grid: 0.025
+inflated_radius: 0.106
+staging_distance: 0.105
+cruise_speed: 0.19
+dock_speed: 0.047
+retry_seconds: 16
