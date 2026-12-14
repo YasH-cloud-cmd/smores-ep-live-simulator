@@ -1,0 +1,82 @@
+name: Holonomic vehicle assembly
+modules:
+- id: 0
+  x: -0.421
+  y: 0.388
+  theta: -0.76
+- id: 1
+  x: 0
+  y: 0
+  theta: 0
+- id: 2
+  x: -0.11
+  y: -0.469
+  theta: 1.445
+- id: 3
+  x: 0.386
+  y: -0.143
+  theta: 0.509
+- id: 4
+  x: -0.343
+  y: 0.082
+  theta: -2.961
+- id: 5
+  x: 0.118
+  y: -0.472
+  theta: 1.7
+- id: 6
+  x: 0.215
+  y: 0.428
+  theta: -2.058
+- id: 7
+  x: -0.342
+  y: -0.044
+  theta: -1.249
+- id: 8
+  x: 0.27
+  y: -0.317
+  theta: 2.416
+root_module: 1
+expected_assignment:
+  0: 1
+  1: 0
+  2: 8
+  3: 5
+  4: 4
+  5: 6
+  6: 3
+  7: 2
+  8: 7
+stages:
+- - - 1
+    - T
+    - 0
+    - L
+  - - 3
+    - T
+    - 0
+    - R
+- - - 4
+    - T
+    - 0
+    - B
+  - - 2
+    - T
+    - 0
+    - T
+- - - 6
+    - T
+    - 2
+    - B
+  - - 7
+    - T
+    - 3
+    - B
+  - - 8
+    - T
+    - 4
+    - B
+  - - 5
+    - T
+    - 1
+    - B

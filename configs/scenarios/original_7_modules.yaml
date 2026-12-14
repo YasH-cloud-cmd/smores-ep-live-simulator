@@ -1,0 +1,72 @@
+name: Mobile manipulator
+modules:
+- id: 0
+  x: 0.017
+  y: 0.357
+  theta: 1.142
+- id: 1
+  x: 0
+  y: 0
+  theta: 0
+- id: 2
+  x: 0.305
+  y: 0.129
+  theta: 0.641
+- id: 3
+  x: -0.318
+  y: -0.132
+  theta: 0.454
+- id: 4
+  x: -0.318
+  y: 0.158
+  theta: 0.823
+- id: 5
+  x: 0.264
+  y: -0.448
+  theta: -0.763
+- id: 6
+  x: -0.172
+  y: -0.38
+  theta: -2.431
+root_module: 1
+expected_assignment:
+  0: 1
+  1: 5
+  2: 2
+  3: 0
+  4: 6
+  5: 4
+  6: 3
+stages:
+- - - 3
+    - B
+    - 0
+    - L
+  - - 1
+    - B
+    - 0
+    - R
+- - - 2
+    - B
+    - 0
+    - T
+  - - 4
+    - T
+    - 0
+    - B
+- - - 5
+    - T
+    - 4
+    - B
+- - - 6
+    - T
+    - 5
+    - B
+articulation:
+  duration: 8.5
+  terminal_role: 6
+  minimum_rise: 0.06
+  commands:
+    - {role: 4, start: 0.0, ramp: 3.5, tilt: -1.50}
+    - {role: 5, start: 2.0, ramp: 3.5, tilt: -0.64}
+    - {role: 6, start: 3.5, ramp: 3.5, tilt: -0.25}

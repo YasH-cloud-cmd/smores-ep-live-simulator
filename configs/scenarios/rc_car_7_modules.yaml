@@ -1,0 +1,66 @@
+name: RC car
+modules:
+- id: 1
+  x: 0.07
+  y: 0.155
+  theta: -1.352
+- id: 2
+  x: 0.0
+  y: 0.0
+  theta: 0.0
+- id: 3
+  x: -0.066
+  y: -0.25
+  theta: 0.997
+- id: 4
+  x: -0.299
+  y: 0.17
+  theta: 0.811
+- id: 5
+  x: 0.311
+  y: 0.197
+  theta: -2.539
+- id: 6
+  x: 0.33
+  y: -0.373
+  theta: -2.728
+- id: 7
+  x: -0.487
+  y: 0.218
+  theta: -0.436
+root_module: 2
+expected_assignment:
+  0: 2
+  1: 1
+  2: 3
+  3: 5
+  4: 7
+  5: 6
+  6: 4
+stages:
+- - - 1
+    - R
+    - 0
+    - L
+  - - 2
+    - L
+    - 0
+    - R
+- - - 6
+    - T
+    - 2
+    - B
+  - - 4
+    - T
+    - 1
+    - B
+  - - 5
+    - B
+    - 2
+    - T
+  - - 3
+    - B
+    - 1
+    - T
+incomplete: 'RC car unavailable: the counterweighted helper''s lift and delivery operation
+  is not implemented.'
