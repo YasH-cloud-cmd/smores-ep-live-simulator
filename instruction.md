@@ -1,16 +1,11 @@
 # Run the SMORES-EP simulator
 
-## Install on Ubuntu
+## Installation and platform commands
 
-Use a graphical Ubuntu desktop with OpenGL and Python 3.11 or newer. Open a terminal in the project's root directory, where `main.py` is located.
+- [Windows setup and launch](instructions-windows.md)
+- [Ubuntu 26.04 LTS setup and launch](instructions-ubuntu-26.04.md)
 
-```bash
-sudo apt update
-sudo apt install python3 python3-venv libgl1 libegl1 libxrandr2 libxi6 libxcursor1 libxinerama1 fonts-dejavu-core
-python3 -m venv .venv
-.venv/bin/python -m pip install --upgrade pip
-.venv/bin/python -m pip install -r requirements.txt
-```
+The command examples below use Ubuntu paths. The Windows guide shows the PowerShell equivalents.
 
 ## Launch and draw a shape
 
@@ -53,4 +48,4 @@ For a quick custom target, keep the center tile, add the squares immediately abo
 
 Use `--record` to save PNG snapshots, plots, and metrics. Outputs go to `results/` by default. Use `--output DIR` to select another directory.
 
-If the window fails to open, run the interactive command from a desktop session and verify that `DISPLAY` or `WAYLAND_DISPLAY` is set. Use `--headless` on a machine without a graphical session. ROS 2 is optional.
+ROS 2 is optional.
